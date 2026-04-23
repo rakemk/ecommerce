@@ -1,0 +1,3 @@
+-- Optional seed script.
+-- The API is responsible for creating roles and users in normal operation.
+-- Use the REST endpoints to create the required roles and demo accounts.
